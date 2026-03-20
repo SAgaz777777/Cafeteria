@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Black Coffeth | Heavy Metal & Coffee</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <style>
+      html { scroll-behavior: smooth; }
+      
+      /* Estilização Temática Black Sabbath */
+      :root {
+        --sabbath-purple: #4b0082;
+        --sabbath-dark: #121212;
+      }
+
+      body { background-color: #f4f4f4; }
+
+      .navbar-brand { letter-spacing: 2px; }
+
+      /* Ajustes do Carrossel */
+      .carousel-item {
+        height: 500px;
+        min-height: 350px;
+        background-color: var(--sabbath-dark);
+      }
+      
+      .carousel-caption {
+        bottom: 20%;
+        text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+      }
+
+      .btn-sabbath {
+        background-color: var(--sabbath-purple);
+        color: white;
+        border: none;
+        transition: 0.3s;
+      }
+
+      .btn-sabbath:hover {
+        background-color: #6a0dad;
+        color: white;
+        transform: scale(1.05);
+      }
+
+      .card-img-top {
+        transition: transform 0.3s;
+      }
+
+      .card:hover .card-img-top {
+        transform: scale(1.05);
+      }
+    </style>
+  </head>
+  <body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-uppercase" href="#">🎸 Black Coffeth</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto gap-3">
+            <li class="nav-item"><a href="#sobre" class="nav-link">Sobre</a></li>
+            <li class="nav-item"><a href="#cardapio" class="nav-link">Cardápio</a></li>
+            <li class="nav-item"><a href="#contato" class="nav-link">Contato</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section id="inicio">
+        <div id="carrosselSabbath" class="carousel slide carousel-fade" data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carrosselSabbath" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#carrosselSabbath" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#carrosselSabbath" data-bs-slide-to="2"></button>
+          </div>
+          
+          <div class="carousel-inner">
+            <div class="carousel-item active" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1920'); background-size: cover; background-position: center;">
+              <div class="carousel-caption">
+                <h1 class="display-2 fw-bold text-warning">PARANOID BREW</h1>
+                <p class="lead">Um café tão encorpado que você vai achar que está perdendo a cabeça.</p>
+                <a href="#cardapio" class="btn btn-sabbath btn-lg rounded-pill px-4">Experimente</a>
+              </div>
+            </div>
+            
+            <div class="carousel-item" style="background: linear-gradient(rgba(75,0,130,0.5), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1559056199-641a0ac8b55e?q=80&w=1920'); background-size: cover; background-position: center;">
+              <div class="carousel-caption">
+                <h1 class="display-2 fw-bold" style="color: #bc85ff;">MASTER OF REALITY</h1>
+                <p class="lead">Onde a torra artesanal encontra a verdadeira essência do grão.</p>
+              </div>
+            </div>
+
+            <div class="carousel-item" style="background: linear-gradient(rgba(139,0,0,0.5), rgba(0,0,0,0.9)), url('https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=1920'); background-size: cover; background-position: center;">
+              <div class="carousel-caption">
+                <h1 class="display-2 fw-bold text-danger">IRON MAN Macchiato</h1>
+                <p class="lead">Dose dupla de espresso para quem tem nervos de aço.</p>
+              </div>
+            </div>
+          </div>
+
+          <button class="carousel-control-prev" type="button" data-bs-target="#carrosselSabbath" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carrosselSabbath" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+      </section>
+
+      <section id="sobre" class="py-5 bg-white border-bottom">
+        <div class="container py-4">
+          <div class="row align-items-center">
+            <div class="col-lg-6 mb-4 mb-lg-0">
+              <h2 class="fw-bold mb-4">Desde 1968</h2>
+              <p class="text-secondary lh-lg">
+                Fundado no mesmo ano em que o Heavy Metal começou a ganhar forma, o <strong>Black Coffeth</strong> nasceu da paixão por café de alta intensidade. Selecionamos grãos escuros e torramos artesanalmente para uma experiência única.
+              </p>
+            </div>
+            <div class="col-lg-6 text-center">
+              <img src="Gemini_Generated_Image_6qojxq6qojxq6qoj.png" alt="Interior" class="img-fluid rounded shadow-lg" style="max-height: 350px; object-fit: cover" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="cardapio" class="py-5 bg-light">
+  <style>
+    .card-img-top {
+      height: 250px; /* Define uma altura fixa para todas as imagens */
+      object-fit: cover; /* Faz a imagem preencher o espaço sem esticar */
+    }
+  </style>
+
+  <div class="container">
+    <h2 class="fw-bold text-center mb-5">Menu do Submundo</h2>
+    <div class="row g-4">
+      
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm overflow-hidden">
+          <img src="cafe expresso.webp" class="card-img-top" alt="N.I.Bean">
+          <div class="card-body text-center d-flex flex-column">
+            <h5 class="card-title fw-bold">N.I.Bean (Expresso)</h5>
+            <p class="card-text text-muted small">Escuro, denso e clássico.</p>
+            <p class="fw-bold fs-5 mt-auto mb-0">R$ 8,00</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm overflow-hidden">
+          <img src="cappuccino.webp" class="card-img-top" alt="Ozzpuccino">
+          <div class="card-body text-center d-flex flex-column">
+            <h5 class="card-title fw-bold">Ozzpuccino</h5>
+            <p class="card-text text-muted small">Leite cremoso com o toque do Prince of Darkness.</p>
+            <p class="fw-bold fs-5 mt-auto mb-0">R$ 12,00</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm overflow-hidden">
+          <img src="cafegelado.webp" class="card-img-top" alt="Snowblind Cold Brew">
+          <div class="card-body text-center d-flex flex-column">
+            <h5 class="card-title fw-bold">Snowblind Cold Brew</h5>
+            <p class="card-text text-muted small">Extraído a frio por 18 horas. Refrescante, suave e alucinante.</p>
+            <p class="fw-bold fs-5 mt-auto mb-0">R$ 14,00</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm overflow-hidden">
+          <img src="cafe.webp" class="card-img-top" alt="Children of the Mocha">
+          <div class="card-body text-center d-flex flex-column">
+            <h5 class="card-title fw-bold">Children of the Mocha</h5>
+            <p class="card-text text-muted small">Expresso pesado afogado em chocolate belga amargo e chantilly.</p>
+            <p class="fw-bold fs-5 mt-auto mb-0">R$ 16,00</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm overflow-hidden">
+          <img src="cha.jpg" class="card-img-top" alt="Sweet Leaf Tea">
+          <div class="card-body text-center d-flex flex-column">
+            <h5 class="card-title fw-bold">Sweet Leaf Tea</h5>
+            <p class="card-text text-muted small">Infusão premium e relaxante de ervas frescas para acalmar a alma.</p>
+            <p class="fw-bold fs-5 mt-auto mb-0">R$ 10,00</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm overflow-hidden">
+          <img src="dosedupla.webp" class="card-img-top" alt="Iron Man Macchiato">
+          <div class="card-body text-center d-flex flex-column">
+            <h5 class="card-title fw-bold">Iron Man Macchiato</h5>
+            <p class="card-text text-muted small">Dose dupla de espresso resistente manchada com espuma de leite.</p>
+            <p class="fw-bold fs-5 mt-auto mb-0">R$ 11,00</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+      <section id="contato" class="py-5 bg-white">
+        <div class="container">
+          <h2 class="fw-bold text-center mb-5">Convoque-nos</h2>
+          <div class="row g-5">
+            <div class="col-lg-6">
+              <form>
+                <div class="form-floating mb-3">
+                  <input type="text" class="form-control bg-light" id="n" placeholder="Nome">
+                  <label for="n">Nome</label>
+                </div>
+                <div class="form-floating mb-3">
+                  <input type="email" class="form-control bg-light" id="e" placeholder="Email">
+                  <label for="e">E-mail</label>
+                </div>
+                <button type="submit" class="btn btn-dark btn-lg w-100 rounded-pill">Enviar Mensagem</button>
+              </form>
+            </div>
+            <div class="col-lg-5 offset-lg-1">
+              <h5 class="fw-bold">📍 Ritual de Localização</h5>
+              <p class="text-secondary">Rua das Flores Sombrias, 123 - Centro</p>
+              <h5 class="fw-bold">⏰ Horário de Culto</h5>
+              <p class="text-secondary">Segunda a Sábado: 16h às 02h</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4">
+      <div class="container">
+        <p class="mb-0 small text-white-50">© 2024 Black Coffeth - Handcrafted in the Dark.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
